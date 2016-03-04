@@ -24,4 +24,4 @@ to load the grid:
 `z= run.step_00017.grid.z.data`  
 `l= run.step_00017.grid.l.data`  
 
-the step object is construct by reading the data folder of RUN_PATH. So all the available data are accessible by the run object. 
+the step object is construct by reading the data folder of RUN_PATH. So all the available data are accessible by exploring the run object. 

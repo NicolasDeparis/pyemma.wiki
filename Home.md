@@ -18,7 +18,7 @@ To load the particles positions of the step # 17:
 `y= run.step_00017.part.y.data`  
 `z= run.step_00017.part.z.data`  
 
-to load the grid:
+to load the grid:  
 `x= run.step_00017.grid.x.data`  
 `y= run.step_00017.grid.y.data`  
 `z= run.step_00017.grid.z.data`  

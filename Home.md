@@ -5,7 +5,6 @@ To import library:
 `from pyemma import *`  
 
 Where PYEMMA_PATH is the 'pyemma' folder (containing the __init__.py file).
-It's also possible to add PYEMMA_PATH to PYTHONPATH environment variable.
 
 To reate a "run" object use:  
 `run=io.Run("RUN_PATH")`  

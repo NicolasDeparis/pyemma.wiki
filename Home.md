@@ -4,7 +4,7 @@ To import library:
 `sys.path.insert(0,"PYEMMA_PATH")`  
 `from pyemma import *`  
 
-Where PYEMMA_PATH is the 'pyemma' folder. 
+Where PYEMMA_PATH is the 'pyemma' folder (containing the __init__.py file).
 It's also possible to add PYEMMA_PATH to PYTHONPATH environment variable.
 
 To reate a "run" object use:  
